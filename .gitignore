@@ -218,3 +218,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# LATENT - Local datasets
+/data/*
+!/data/.gitkeep
+
+# Local environment files
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
