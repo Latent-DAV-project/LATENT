@@ -220,9 +220,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 
-# LATENT - Local datasets
-/data/*
-!/data/.gitkeep
+
 
 # Local environment files
 .env.*
