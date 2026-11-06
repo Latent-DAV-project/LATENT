@@ -1,5 +1,5 @@
 # LATENT
-مشروع الملكة غفران واتباعها
+  
 # LATENT – Data Analysis & Visualization
 
 ## Project Overview
