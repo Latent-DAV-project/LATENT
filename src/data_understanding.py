@@ -3,13 +3,7 @@ import pandas as pd
 
 # Load the original text file and separate values into columns
 file_path = "data/train_FD001.txt"
-df = pd.read_csv(file_path, sep=r"\s+", header=None)
-
-# Display the data before adding column names
-print("Data before adding column names:")
-print(df.head())
-print("Number of columns:", df.shape[1])
-
+raw_df = pd.read_csv(file_path, sep=r"\s+", header=None)
 
 # Assign column names
 column_names = (
@@ -18,10 +12,16 @@ column_names = (
     + [f"sensor_{i}" for i in range(1, 22)]
 )
 
-df.columns = column_names
+raw_df.columns = column_names
 
-# Display the data after adding column names
-print("\nData after adding column names:")
+print("Original text file converted into columns.")
+print("Number of columns:", raw_df.shape[1])
+
+
+# Load the organized Excel dataset
+df = pd.read_excel("data/FD001_organized.xlsx")
+
+print("\nOrganized dataset:")
 print(df.head())
 
 
@@ -64,13 +64,25 @@ print("\nEngines starting at cycle 1:", (start_cycles == 1).sum())
 print("Total engines:", len(start_cycles))
 
 
-# Save the structured dataset
-df.to_csv("data/FD001_structured.csv", index=False)
+# Compare the original and organized datasets
+print("\nOriginal shape:", raw_df.shape)
+print("Organized shape:", df.shape)
 
+# Compare column names and data values
+print("Same columns:", raw_df.columns.equals(df.columns))
 
-# Verify the exported dataset
-structured_df = pd.read_csv("data/FD001_structured.csv")
+if raw_df.shape == df.shape and raw_df.columns.equals(df.columns):
+    # Compare values without requiring identical data types
+    import numpy as np
 
-print("\nOriginal shape:", df.shape)
-print("Exported shape:", structured_df.shape)
-print("Data matches:", df.equals(structured_df))
+    print(
+        "Data matches:",
+        np.allclose(
+            raw_df.to_numpy(dtype=float),
+            df.to_numpy(dtype=float),
+            rtol=0,
+            atol=1e-8
+        )
+    )
+else:
+    print("Data matches: False")
