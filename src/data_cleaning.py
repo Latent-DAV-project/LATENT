@@ -99,6 +99,7 @@ print("Duplicates After:", df_cleaned.duplicated().sum())
 print("\nConstant Columns Before:", (df.nunique() == 1).sum())
 print("Constant Columns After:", (df_cleaned.nunique() == 1).sum())
 
+# Document cleaning decisions
 print("Missing Values: No action needed")
 print("Duplicates: No action needed")
 print("Structural Errors: None")
