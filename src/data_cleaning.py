@@ -8,7 +8,6 @@ df = pd.read_excel(file_path)
 
 # Display the first five rows
 df.head()
-display(df.head())
 
 # Check dataset dimensions
 print("Dataset shape:", df.shape)
