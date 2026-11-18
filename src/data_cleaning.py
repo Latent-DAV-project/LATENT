@@ -7,7 +7,7 @@ file_path = "FD001_organized.xlsx.xlsx"
 df = pd.read_excel(file_path)
 
 # Display the first five rows
-df.head()
+print(df.head())
 
 # Check dataset dimensions
 print("Dataset shape:", df.shape)
