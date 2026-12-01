@@ -40,7 +40,7 @@ print("\nNon-numeric columns:",
       df.select_dtypes(exclude=[np.number]).columns.tolist())
 
 # Detect outliers in sensor columns using IQR
-sensor_columns = [col for col in df.columns if col.startswith("sensor_")]
+sensor_columns = [col for col in df.columns if col.startswith("s_")]
 outlier_counts = {}
 
 for sensor in sensor_columns:
