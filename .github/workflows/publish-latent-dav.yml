@@ -1,10 +1,7 @@
 name: Publish LATENT DAV Presentation
 
+# Deployment is intentionally manual until the team approves public release.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'presentation/LATENT_DAV_Public_Website.zip'
   workflow_dispatch:
 
 permissions:
@@ -25,7 +22,7 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Unpack presentation website
+      - name: Verify and unpack presentation website
         run: |
           set -e
           test -f presentation/LATENT_DAV_Public_Website.zip
@@ -33,12 +30,12 @@ jobs:
           unzip -q -o presentation/LATENT_DAV_Public_Website.zip -d _site
           test -f _site/index.html
           touch _site/.nojekyll
-      - name: Configure Pages
+      - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Upload pages artifact
+      - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-      - name: Deploy
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
