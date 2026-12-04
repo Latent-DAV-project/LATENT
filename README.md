@@ -57,6 +57,20 @@ LATENT/
 
 The five team members also used individual branches during development. The consolidated final notebook in `main` is the authoritative analysis version.
 
+## Team collaboration and contribution evidence
+
+The project was developed by five team members using individual GitHub branches. The links below connect the task allocation to the available source files and commit histories.
+
+| Team member | Assigned work | Individual work and history |
+| --- | --- | --- |
+| Ghufran | Task 1 — Data Understanding; Task 4, Part A — Bivariate Analysis | [Branch](../../tree/Ghufran) · [Commits](../../commits/Ghufran) |
+| Fajr | Task 2 — Data Wrangling and Cleaning | [Branch](../../tree/Fajr) · [Commits](../../commits/Fajr) |
+| Bushra | Task 3 | [Branch](../../tree/Bushra) · [Commits](../../commits/Bushra) |
+| Mayar | Task 4, Part B | [Branch](../../tree/Mayar) · Individual work file pending upload |
+| Alanoud | Task 5 — Advanced Visualization | [Branch](../../tree/Alanoud) · [Commits](../../commits/Alanoud) |
+
+The [consolidated final notebook](notebooks/LATENT_Final_Student_Clean.ipynb) contains the combined project deliverable. Individual branch histories document work recorded in GitHub; commit counts do not measure the amount of work completed by each team member.
+
 ## Academic context
 
 Created by a team of five Artificial Intelligence students at **Umm Al-Qura University** for a Data Analysis & Visualization course.
