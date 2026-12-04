@@ -63,11 +63,13 @@ The project was developed by five team members using individual GitHub branches.
 
 | Team member | Assigned work | Individual work and history |
 | --- | --- | --- |
-| Ghufran | Task 1 — Data Understanding; Task 4, Part A — Bivariate Analysis | [Branch](../../tree/Ghufran) · [Commits](../../commits/Ghufran) |
-| Fajr | Task 2 — Data Wrangling and Cleaning | [Branch](../../tree/Fajr) · [Commits](../../commits/Fajr) |
-| Bushra | Task 3 | [Branch](../../tree/Bushra) · [Commits](../../commits/Bushra) |
-| Mayar | Task 4, Part B | [Branch](../../tree/Mayar) · Individual work file pending upload |
-| Alanoud | Task 5 — Advanced Visualization | [Branch](../../tree/Alanoud) · [Commits](../../commits/Alanoud) |
+| Ghufran | Task 1 — Data Understanding; Task 4, Part A — Bivariate Analysis | [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Ghufran) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Ghufran) |
+| Fajr | Task 2 — Data Wrangling and Cleaning | [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Fajr) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Fajr) |
+| Bushra | Task 3 | [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Bushra) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Bushra) |
+| Mayar | Task 4, Part B — Statistical Analysis and Hypothesis Testing | [Notebook](https://github.com/Latent-DAV-project/LATENT/blob/Mayar/notebooks/04_bivariate_analysis.ipynb) · [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Mayar) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Mayar) |
+| Alanoud | Task 5 — Advanced Visualization | [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Alanoud) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Alanoud) |
+
+Mayar's Task 4 Part B is documented in a shared Task 4 notebook that also includes Part A for context. Ghufran uploaded the file to GitHub on Mayar's behalf; the upload is not a commit authored by Mayar.
 
 The [consolidated final notebook](notebooks/LATENT_Final_Student_Clean.ipynb) contains the combined project deliverable. Individual branch histories document work recorded in GitHub; commit counts do not measure the amount of work completed by each team member.
 
