@@ -2,7 +2,7 @@
 
 **Umm Al-Qura University · AI3301 Data Analysis and Visualization · Section 6**
 
-- [Final analysis notebook](notebooks/LATENT_Final.ipynb) — Tasks 1–5, results, and the interactive dashboard.
+- [Final analysis notebook on GitHub](https://github.com/Latent-DAV-project/LATENT/blob/main/notebooks/LATENT_Final.ipynb) — Tasks 1–5, results, and the interactive dashboard.
 - [Interactive presentation](https://latent-dav-project.github.io/LATENT/) — Research findings and visualizations.
 - [FD001 data](data/) — Training text file and organized workbook.
 
@@ -69,7 +69,7 @@ The project was developed by five team members using individual GitHub branches.
 
 Mayar's Task 4 Part B is documented in a shared Task 4 notebook that also includes Part A for context. Ghufran uploaded the file to GitHub on Mayar's behalf; the upload is not a commit authored by Mayar.
 
-The [consolidated final notebook](notebooks/LATENT_Final.ipynb) contains the combined project deliverable. Individual branch histories document work recorded in GitHub; commit counts do not measure the amount of work completed by each team member.
+The [consolidated final notebook](https://github.com/Latent-DAV-project/LATENT/blob/main/notebooks/LATENT_Final.ipynb) contains the combined project deliverable. Individual branch histories document work recorded in GitHub; commit counts do not measure the amount of work completed by each team member.
 
 ## Academic context
 
