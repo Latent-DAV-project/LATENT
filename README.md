@@ -35,7 +35,7 @@ These are **descriptive results from simulated operating histories**, not valida
 
 ## Explore the work
 
-**[Final analysis notebook](notebooks/LATENT_Final.ipynb)** — Complete code, explanations, statistical results, visualizations, and the interactive dashboard.
+**[Final analysis notebook]([notebooks/LATENT_Final.ipynb])** — Complete code, explanations, statistical results, visualizations, and the interactive dashboard.
 
 **[Interactive presentation files](presentation/)** — The LATENT × Umm Al-Qura University research presentation and its GitHub Pages publishing setup.
 
@@ -49,7 +49,7 @@ To run the notebook, open the linked `.ipynb` file in **Google Colab**, select *
 LATENT/
 ├── data/                       # FD001 inputs
 ├── notebooks/
-│   └── LATENT_Final.ipynb
+│   └── LATENT_Final(1).ipynb
 ├── presentation/               # Interactive presentation website package
 ├── src/                        # Supporting source files
 └── .github/workflows/          # Presentation publishing workflow
@@ -71,7 +71,7 @@ The project was developed by five team members using individual GitHub branches.
 
 Mayar's Task 4 Part B is documented in a shared Task 4 notebook that also includes Part A for context. Ghufran uploaded the file to GitHub on Mayar's behalf; the upload is not a commit authored by Mayar.
 
-The [consolidated final notebook](notebooks/LATENT_Final.ipynb) contains the combined project deliverable. Individual branch histories document work recorded in GitHub; commit counts do not measure the amount of work completed by each team member.
+The [consolidated final notebook]([notebooks/LATENT_Final.ipynb]) contains the combined project deliverable. Individual branch histories document work recorded in GitHub; commit counts do not measure the amount of work completed by each team member.
 
 ## Academic context
 
