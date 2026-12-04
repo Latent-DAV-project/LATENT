@@ -26,4 +26,4 @@ Once publication is approved, enable **GitHub Actions** as the Pages publishing 
 
 The workflow extracts this archive, verifies that `index.html` is present, and deploys the static site. It does **not** run automatically while the repository is being prepared for release.
 
-The final notebook lives in [`../notebooks/LATENT_Final_Student_Clean.ipynb`](../notebooks/LATENT_Final_Student_Clean.ipynb) and is the scientific source of truth. Do not replace it with presentation data.
+The final notebook lives in [`../notebooks/LATENT_Final_Student_Clean.ipynb`](../notebooks/LATENT_Final.ipynb) and is the scientific source of truth. Do not replace it with presentation data.
