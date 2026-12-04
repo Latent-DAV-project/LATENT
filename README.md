@@ -35,7 +35,7 @@ These are **descriptive results from simulated operating histories**, not valida
 
 ## Explore the work
 
-**[Final analysis notebook](notebooks/LATENT_Final_Student_Clean.ipynb)** — Complete code, explanations, statistical results, visualizations, and the interactive dashboard.
+**[Final analysis notebook](notebooks/LATENT_Final.ipynb)** — Complete code, explanations, statistical results, visualizations, and the interactive dashboard.
 
 **[Interactive presentation files](presentation/)** — The LATENT × Umm Al-Qura University research presentation and its GitHub Pages publishing setup.
 
@@ -49,7 +49,7 @@ To run the notebook, open the linked `.ipynb` file in **Google Colab**, select *
 LATENT/
 ├── data/                       # FD001 inputs
 ├── notebooks/
-│   └── LATENT_Final_Student_Clean.ipynb
+│   └── LATENT_Final.ipynb
 ├── presentation/               # Interactive presentation website package
 ├── src/                        # Supporting source files
 └── .github/workflows/          # Presentation publishing workflow
@@ -65,13 +65,13 @@ The project was developed by five team members using individual GitHub branches.
 | --- | --- | --- |
 | Ghufran | Task 1 — Data Understanding; Task 4, Part A — Bivariate Analysis | [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Ghufran) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Ghufran) |
 | Fajr | Task 2 — Data Wrangling and Cleaning | [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Fajr) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Fajr) |
-| Bushra | Task 3 | [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Bushra) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Bushra) |
+| Bushra | Task 3 - Data Transformation & Univariate EDA | [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Bushra) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Bushra) |
 | Mayar | Task 4, Part B — Statistical Analysis and Hypothesis Testing | [Notebook](https://github.com/Latent-DAV-project/LATENT/blob/Mayar/notebooks/04_bivariate_analysis.ipynb) · [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Mayar) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Mayar) |
 | Alanoud | Task 5 — Advanced Visualization | [Branch](https://github.com/Latent-DAV-project/LATENT/tree/Alanoud) · [Commits](https://github.com/Latent-DAV-project/LATENT/commits/Alanoud) |
 
 Mayar's Task 4 Part B is documented in a shared Task 4 notebook that also includes Part A for context. Ghufran uploaded the file to GitHub on Mayar's behalf; the upload is not a commit authored by Mayar.
 
-The [consolidated final notebook](notebooks/LATENT_Final_Student_Clean.ipynb) contains the combined project deliverable. Individual branch histories document work recorded in GitHub; commit counts do not measure the amount of work completed by each team member.
+The [consolidated final notebook](notebooks/LATENT_Final.ipynb) contains the combined project deliverable. Individual branch histories document work recorded in GitHub; commit counts do not measure the amount of work completed by each team member.
 
 ## Academic context
 
