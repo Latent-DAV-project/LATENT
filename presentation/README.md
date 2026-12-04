@@ -1,14 +1,29 @@
-# LATENT DAV — Interactive Presentation
+# LATENT DAV — Interactive Research Presentation
 
-The approved LATENT DAV interactive HTML presentation is published from `presentation/LATENT_DAV_Public_Website.zip`.
+This folder contains the approved **LATENT × Umm Al-Qura University** interactive research presentation for the NASA C-MAPSS FD001 analysis.
 
-## Publish from this existing organization repository
+The website is packaged in **[LATENT_DAV_Public_Website.zip](LATENT_DAV_Public_Website.zip)**. It includes `index.html`, the styles, JavaScript visualizations, and local data and image assets. It is ready for static hosting.
 
-1. Open the `presentation/` folder in the GitHub repository.
-2. Select **Add file → Upload files** and upload the website-only ZIP named **LATENT_DAV_Public_Website.zip** (not the larger 14 MB development bundle).
-3. Commit to `main`. The workflow **Publish LATENT DAV Presentation** deploys the extracted website.
-4. In **Settings → Pages**, choose **GitHub Actions** as the publishing source if not already selected. Check the **Actions** tab for deployment status.
+## Open it locally
 
-Important: The repository is currently **private**. GitHub Pages from private repositories requires an eligible paid GitHub plan. GitHub Free for organizations supports Pages from public repositories only. Do not change this repository's visibility just to publish without the team's approval.
+Download the ZIP, extract it, and follow the local launch instructions for the packaged website. Keep the files and `assets/` folder together; do not open `index.html` without its dependencies. Some browsers may restrict local file loading, so use a simple local HTTP server if needed.
 
-The site is static HTML/CSS/JavaScript with local data assets. The final scientific notebook should remain independent and unchanged.
+For example, from inside the extracted folder:
+
+```bash
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000/` in your browser.
+
+## Publish with GitHub Pages
+
+The organization repository includes a manual publishing workflow at `.github/workflows/publish-latent-dav.yml`.
+
+**Before publishing:** Obtain agreement from the team about repository visibility and verify the intended GitHub Pages access policy.
+
+Once publication is approved, enable **GitHub Actions** as the Pages publishing source in **Settings → Pages** (if permitted by the organization and repository plan). Then visit **Actions → Publish LATENT DAV Presentation → Run workflow**, select `main`, and run it.
+
+The workflow extracts this archive, verifies that `index.html` is present, and deploys the static site. It does **not** run automatically while the repository is being prepared for release.
+
+The final notebook lives in [`../notebooks/LATENT_Final_Student_Clean.ipynb`](../notebooks/LATENT_Final_Student_Clean.ipynb) and is the scientific source of truth. Do not replace it with presentation data.
