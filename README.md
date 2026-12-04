@@ -1,6 +1,10 @@
 # LATENT — Aircraft Engine Data Analysis & Visualization
 
-**Umm Al-Qura University · Artificial Intelligence · Group Research Project**
+**Umm Al-Qura University · AI3301 Data Analysis and Visualization · Section 6**
+
+- [Final analysis notebook](notebooks/LATENT_Final%20%281%29.ipynb) — Tasks 1–5, results, and the interactive dashboard.
+- [Interactive presentation](https://latent-dav-project.github.io/LATENT/) — Research findings and visualizations.
+- [FD001 data](data/) — Training text file and organized workbook.
 
 LATENT DAV explores how sensor readings change across the recorded operating histories of simulated aircraft engines. Using the **NASA C-MAPSS FD001 training dataset**, we move from data preparation and cleaning to statistical analysis and interactive visual exploration.
 
@@ -33,15 +37,9 @@ For **90 of 100 engines**, the within-engine correlation was higher in the Late 
 
 These are **descriptive results from simulated operating histories**, not validated aircraft fault detection or operational predictions. In particular, retrospective remaining useful life (RUL) is derived from the *known final recorded cycle* of each engine, and statistical outliers or K-Means clusters are not confirmed fault or health labels.
 
-## Explore the work
+## Run the analysis
 
-**[Final analysis notebook]([notebooks/LATENT_Final.ipynb])** — Complete code, explanations, statistical results, visualizations, and the interactive dashboard.
-
-**[Interactive presentation files](presentation/)** — The LATENT × Umm Al-Qura University research presentation and its GitHub Pages publishing setup.
-
-**[Dataset files](data/)** — Original FD001 training text file and organized workbook used for exploration.
-
-To run the notebook, open the linked `.ipynb` file in **Google Colab**, select **Runtime → Run all**, and allow internet access for its documented GitHub-hosted data inputs. The final notebook was executed successfully in Colab.
+Open the [final notebook in Google Colab](https://colab.research.google.com/github/Latent-DAV-project/LATENT/blob/main/notebooks/LATENT_Final%20%281%29.ipynb) and select **Runtime → Run all**. The notebook downloads the two FD001 inputs from GitHub. For the presentation archive and local viewing instructions, see the [presentation folder](presentation/).
 
 ## Repository structure
 
@@ -49,7 +47,7 @@ To run the notebook, open the linked `.ipynb` file in **Google Colab**, select *
 LATENT/
 ├── data/                       # FD001 inputs
 ├── notebooks/
-│   └── LATENT_Final(1).ipynb
+│   └── LATENT_Final (1).ipynb
 ├── presentation/               # Interactive presentation website package
 ├── src/                        # Supporting source files
 └── .github/workflows/          # Presentation publishing workflow
@@ -71,12 +69,10 @@ The project was developed by five team members using individual GitHub branches.
 
 Mayar's Task 4 Part B is documented in a shared Task 4 notebook that also includes Part A for context. Ghufran uploaded the file to GitHub on Mayar's behalf; the upload is not a commit authored by Mayar.
 
-The [consolidated final notebook]([notebooks/LATENT_Final.ipynb]) contains the combined project deliverable. Individual branch histories document work recorded in GitHub; commit counts do not measure the amount of work completed by each team member.
+The [consolidated final notebook](notebooks/LATENT_Final%20%281%29.ipynb) contains the combined project deliverable. Individual branch histories document work recorded in GitHub; commit counts do not measure the amount of work completed by each team member.
 
 ## Academic context
 
 Created by a team of five Artificial Intelligence students at **Umm Al-Qura University** for a Data Analysis & Visualization course.
 
 **Tools:** Python, pandas, NumPy, Matplotlib, SciPy, scikit-learn, Plotly, ipywidgets, Jupyter / Google Colab, and GitHub.
-
-The academic report and public presentation URL will be linked here after final publication.

@@ -4,6 +4,8 @@ This folder contains the approved **LATENT × Umm Al-Qura University** interacti
 
 The website is packaged in **[LATENT_DAV_Public_Website.zip](LATENT_DAV_Public_Website.zip)**. It includes `index.html`, the styles, JavaScript visualizations, and local data and image assets. It is ready for static hosting.
 
+[Open the published presentation](https://latent-dav-project.github.io/LATENT/)
+
 ## Open it locally
 
 Download the ZIP, extract it, and follow the local launch instructions for the packaged website. Keep the files and `assets/` folder together; do not open `index.html` without its dependencies. Some browsers may restrict local file loading, so use a simple local HTTP server if needed.
@@ -26,4 +28,4 @@ Once publication is approved, enable **GitHub Actions** as the Pages publishing 
 
 The workflow extracts this archive, verifies that `index.html` is present, and deploys the static site. It does **not** run automatically while the repository is being prepared for release.
 
-The final notebook lives in [`../notebooks/LATENT_Final(1).ipynb`]([../notebooks/LATENT_Final.ipynb]) and is the scientific source of truth. Do not replace it with presentation data.
+The [final analysis notebook](../notebooks/LATENT_Final%20%281%29.ipynb) is the scientific source of truth. Do not replace it with presentation data.
